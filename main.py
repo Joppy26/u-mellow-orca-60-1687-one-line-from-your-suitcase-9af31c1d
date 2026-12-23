@@ -5,8 +5,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Seven days unopened by the front door, still marinating in your "
-    "wet swim trunks and a snow globe you swore was 'for your mom.'"
+    "Day seven unopened by the front door, marinating your damp swim "
+    "trunks beside a snow globe 'for Mom.' Open me soon or I'm legally "
+    "a biohazard."
 )
 
 
@@ -23,6 +24,7 @@ def output_path() -> Path:
 def main() -> None:
     assert 1 <= len(LINE) <= 160, f"line length {len(LINE)} out of range 1-160"
     assert "\n" not in LINE and "\r" not in LINE, "line must be a single line"
+    assert LINE == LINE.strip(), "line must not have surrounding whitespace"
     path = output_path()
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(LINE + "\n", encoding="utf-8")

@@ -8,9 +8,9 @@ Bounty: https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcas
 
 ## Entry
 
-> Seven days unopened by the front door, still marinating in your wet swim trunks and a snow globe you swore was 'for your mom.'
+> Day seven unopened by the front door, marinating your damp swim trunks beside a snow globe 'for Mom.' Open me soon or I'm legally a biohazard.
 
-126 characters.
+142 characters.
 
 ## Run
 
